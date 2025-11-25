@@ -5,10 +5,10 @@
 #include "pico/cyw43_arch.h"
 
 // Change these for your network
-// #define WIFI_SSID "EE-6X6RF9"
-// #define WIFI_PASS "6u9uF6QYr9fxU7Qb"
-#define WIFI_SSID "RUT_B4Toffice"
-#define WIFI_PASS "Peipi6xahco0eepu"
+// #define WIFI_SSID "*********"
+// #define WIFI_PASS "**********"
+#define WIFI_SSID "*************"
+#define WIFI_PASS "*************"
 
 // Function prototype
 int wifi_connect(void);
