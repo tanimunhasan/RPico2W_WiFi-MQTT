@@ -13,7 +13,8 @@ int wifi_connect(void) {
 
     int r = cyw43_arch_wifi_connect_timeout_ms(WIFI_SSID, WIFI_PASS,
                                                CYW43_AUTH_WPA2_AES_PSK, 15000);
-    if (r) {
+    if (r) 
+    {
         printf("Connect failed, code %d\n", r);
         return -1;
     }

@@ -7,11 +7,13 @@
 int main()
 {
     stdio_init_all();
-    if(wifi_connect()==0){
+    if(wifi_connect()==0)
+    {
             printf("Connected to Wi-Fi successfully!\n");  
         }
         
-        else{
+        else
+        {
             printf("Failed to connect to Wi-Fi.\n");
         }
         sleep_ms(2000);
